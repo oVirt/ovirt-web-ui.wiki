@@ -22,4 +22,4 @@ App is served under `/ovirt-engine/web-ui` (unless configured otherwise). There 
 * has `.brand` suffix
 * alphabetically first.
 
-By default this is a symlink `00-ovirt.brand` pointing to `/usr/share/ovirt-web-ui/branding`.
+By default this is a symlink `00-ovirt.brand` pointing to `/usr/share/ovirt-web-ui/branding/ovirt`.
