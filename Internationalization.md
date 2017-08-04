@@ -43,7 +43,7 @@ Web UI uses internationalization libraries from [format.js][5] project. [intl-me
 
 ## Zanata
 
-Messages are translated using Zanata translation platform. [Project page][1]. Communication with Zanata platform is done by `zanata-cli` client (`zanata-client` rpm package, [documentation][2]). To configure the `zanata-cli` one needs to download `~/.config/zanata.ini` from Zanata user settings and `zanata.xml` (in root of project, already in git) from project settings.
+Messages are translated using Zanata translation platform. [Project page][1]. Communication with Zanata platform is done by [`zanata-cli`][2] client (`zanata-client` rpm package). To configure the `zanata-cli` one needs to download `~/.config/zanata.ini` from Zanata user settings and `zanata.xml` (in root of project, already in git) from project settings.
 
 ### Workflow
 
