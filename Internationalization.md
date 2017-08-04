@@ -28,6 +28,8 @@ import { id } from './intl'
 const rendered = (<FormattedMessage id={id.foo} values={ var: 'bar' } />) // <span>Foo bar</span>
 ```
 
+Please note that `<FormattedMessage>` component wraps rendered string in often unnecessary `<span>`.
+
 ## I18l libraries
 
 Web UI uses internationalization libraries from [format.js][5] project. [intl-messageformat][6] to format messages and [react-intl][7] to render strings in React environment.
