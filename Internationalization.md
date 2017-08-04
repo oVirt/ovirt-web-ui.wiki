@@ -1,0 +1,54 @@
+## How to add and use a message
+
+All messages are kept in `messages` object in `src/intl/messages.js`. Message values are in [ICU Message][3] format ([demo][4]).
+
+Message define as
+
+src/intl/messages.js:
+``` javascript
+export const messages = {
+    foo: 'Foo {var}'
+}
+```
+
+can be used either programmatically (preferred way)
+
+``` javascript
+import { msg } from './intl'
+
+const translated = msg.foo({ var: 'bar' }) // 'Foo bar'
+```
+
+or declaratively
+
+``` jsx
+import { FormattedMessage } from 'react-intl'
+import { id } from './intl'
+
+const rendered = (<FormattedMessage id={id.foo} values={ var: 'bar' } />) // <span>Foo bar</span>
+```
+
+## I18l libraries
+
+Web UI uses internationalization libraries from [format.js][5] project. [intl-messageformat][6] to format messages and [react-intl][7] to render strings in React environment.
+
+## Zanata
+
+Messages are translated using Zanata translation platform. [Project page][1]. Communication with Zanata platform is done by `zanata-cli` client (`zanata-client` rpm package, [documentation][2]). To configure the `zanata-cli` one needs to download `~/.config/zanata.ini` from Zanata user settings and `zanata.xml` (in root of project, already in git) from project settings.
+
+### Workflow
+
+Threre are 4 yarn scripts dedicated to translations intended to be used in following order:
+
+1. `intl:extract` extracts messages to `extra/to-zanata` directory into a '.pot' file.
+2. `intl:push` uploads strings to Zanata
+3. `intl:pull` downloads translated strings from Zanata and stores them in `extra/from-zanata` directory in form of a '.po' file per language.
+4. `intl:apply` converts `.po` files to `src/intl/translated-messages.json` that are consumed by the application.
+
+[1]: https://translate.zanata.org/project/view/ovirt-web-ui
+[2]: http://docs.zanata.org/en/release/client
+[3]: http://userguide.icu-project.org/formatparse/messages
+[4]: https://formatjs.io/guides/message-syntax/
+[5]: https://formatjs.io
+[6]: https://www.npmjs.com/package/intl-messageformat
+[7]: https://www.npmjs.com/package/react-intl
