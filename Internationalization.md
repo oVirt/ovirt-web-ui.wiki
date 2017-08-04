@@ -30,6 +30,13 @@ const rendered = (<FormattedMessage id={id.foo} values={ var: 'bar' } />) // <sp
 
 Please note that `<FormattedMessage>` component wraps rendered string in often unnecessary `<span>`.
 
+## Locale selection
+
+* When the application is loaded and the url contains query parameter `locale` value of which is supported, this locale is used.
+* If value of `navigator.language` is supported, this locale is used.
+* If a value of `navigator.language` is supported, this locale is used.
+* `en`
+
 ## I18l libraries
 
 Web UI uses internationalization libraries from [format.js][5] project. [intl-messageformat][6] to format messages and [react-intl][7] to render strings in React environment.
