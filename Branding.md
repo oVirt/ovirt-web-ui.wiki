@@ -1,5 +1,3 @@
-# Branding
-
 It allows to change look & feel of web-ui by changes css, application strings and graphics.
 
 ## Branding package content
