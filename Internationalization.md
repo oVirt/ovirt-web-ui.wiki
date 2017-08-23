@@ -54,6 +54,8 @@ Threre are 4 yarn scripts dedicated to translations intended to be used in follo
 3. `intl:pull` downloads translated strings from Zanata and stores them in `extra/from-zanata` directory in form of a '.po' file per language.
 4. `intl:apply` converts `.po` files to `src/intl/translated-messages.json` that are consumed by the application.
 
+`zanata-cli push --push-type=trans -l it,ja,fr` can be used to upload selected '.po' files. This is often used when English value is changed.
+
 [1]: https://translate.zanata.org/project/view/ovirt-web-ui
 [2]: http://docs.zanata.org/en/release/client
 [3]: http://userguide.icu-project.org/formatparse/messages
