@@ -73,7 +73,7 @@ Threre are 4 yarn scripts dedicated to translations intended to be used in follo
 
 1. `yarn run intl:extract` to create `extra/to-zanata/messages.pot`
 2. `yarn run intl:pull` to download files from Zanata to `extra/from-zanata` directory
-3. `yarn run intl:apply` to update `src/intl/messages` based on content of `extra/from-zanata` and `extra/to-zanata/messages.pot`
+3. `yarn run intl:apply` to update `src/intl/messages.js` based on content of `extra/from-zanata` and `extra/to-zanata/messages.pot`
 
 [1]: https://translate.zanata.org/project/view/ovirt-web-ui
 [2]: http://docs.zanata.org/en/release/client
