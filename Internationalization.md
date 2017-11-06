@@ -56,6 +56,25 @@ Threre are 4 yarn scripts dedicated to translations intended to be used in follo
 
 `zanata-cli push --push-type=trans -l it,ja,fr` can be used to upload selected '.po' files. This is often used when English value is changed.
 
+## How to
+
+### Upgrade zanata version
+
+1. Create new version in Zanata by cloning
+    1. Go at https://translate.zanata.org/project/view/ovirt-web-ui/versions.
+    2. Click "..." > "New Version".
+    3. Check "Copy from previous version".
+2. (optional) Make old version read-only if applicable.
+    1. Go at https://translate.zanata.org/iteration/view/ovirt-web-ui/{old-version-name}/settings
+    2. Click "Make this version read only"
+3. Update value of `/config/project-version` tag in file `zanata.xml` in the repository.
+
+### Download new translations from Zanata to the repo
+
+1. `yarn run intl:extract` to create `extra/to-zanata/messages.pot`
+2. `yarn run intl:pull` to download files from Zanata to `extra/from-zanata` directory
+3. `yarn run intl:apply` to update `src/intl/messages` based on content of `extra/from-zanata` and `extra/to-zanata/messages.pot`
+
 [1]: https://translate.zanata.org/project/view/ovirt-web-ui
 [2]: http://docs.zanata.org/en/release/client
 [3]: http://userguide.icu-project.org/formatparse/messages
