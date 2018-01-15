@@ -3,6 +3,7 @@ It allows to change look & feel of web-ui by changes css, application strings an
 ## Branding package content
 
 * `style.css`
+* `brand.css` - css rules inherited from the engine
 * `fixed-strings.json` - application strings that are not translated, corresponds to `src/branding.js#fixedStrings` type
 * graphics resources
 
