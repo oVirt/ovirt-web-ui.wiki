@@ -43,7 +43,7 @@ Web UI uses internationalization libraries from [format.js][5] project. [intl-me
 
 ## Zanata
 
-Messages are translated using Zanata translation platform. [Project page][1]. Communication with Zanata platform is done by [`zanata-cli`][2] client (`zanata-client` rpm package). To configure the `zanata-cli` one needs to download `~/.config/zanata.ini` from Zanata user settings and `zanata.xml` (in root of project, already in git) from project settings.
+Messages are translated using Zanata translation platform. [Project page][1]. Communication with Zanata platform is done by [`zanata-cli`][2] client (`zanata-client` rpm package). To configure the `zanata-cli` one needs to download `~/.config/zanata.ini` from [Zanata user settings][8] and `zanata.xml` (in root of project, already in git) from project settings.
 
 ### Workflow
 
@@ -82,3 +82,4 @@ Threre are 4 yarn scripts dedicated to translations intended to be used in follo
 [5]: https://formatjs.io
 [6]: https://www.npmjs.com/package/intl-messageformat
 [7]: https://www.npmjs.com/package/react-intl
+[8]: https://translate.zanata.org/dashboard/settings/client
